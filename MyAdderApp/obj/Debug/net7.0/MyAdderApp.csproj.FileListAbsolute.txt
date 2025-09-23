@@ -1,0 +1,15 @@
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\MyAdderApp.csproj.AssemblyReference.cache
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\MyAdderApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\MyAdderApp.AssemblyInfoInputs.cache
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\MyAdderApp.AssemblyInfo.cs
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\MyAdderApp.csproj.CoreCompileInputs.cache
+C:\Users\91801\Desktop\project_2\MyAdderApp\bin\Debug\net7.0\MyAdderApp.exe
+C:\Users\91801\Desktop\project_2\MyAdderApp\bin\Debug\net7.0\MyAdderApp.deps.json
+C:\Users\91801\Desktop\project_2\MyAdderApp\bin\Debug\net7.0\MyAdderApp.runtimeconfig.json
+C:\Users\91801\Desktop\project_2\MyAdderApp\bin\Debug\net7.0\MyAdderApp.dll
+C:\Users\91801\Desktop\project_2\MyAdderApp\bin\Debug\net7.0\MyAdderApp.pdb
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\MyAdderApp.dll
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\refint\MyAdderApp.dll
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\MyAdderApp.pdb
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\MyAdderApp.genruntimeconfig.cache
+C:\Users\91801\Desktop\project_2\MyAdderApp\obj\Debug\net7.0\ref\MyAdderApp.dll
